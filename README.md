@@ -1,6 +1,6 @@
 # Background Blur Improved
 
-A mod for Hollow Knight: Silksong that improves the quality of the blurred background, and allows some customizations.
+A fork of a mod for Hollow Knight: Silksong that improves the quality of the blurred background, and allows some customizations.
 
 
 ## Features
