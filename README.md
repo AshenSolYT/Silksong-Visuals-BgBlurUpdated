@@ -100,6 +100,8 @@ Using a combination of these parameters can make the game look the same, but com
 - `FinalUpscalePreset` (Default `Quality`): Scaling preset scales on display resolution `UltraQuality` 77%, `Quality` 66%, `Balanced` 59%, `Performance` 50%.
 - `FinalUpscaleTaps` (Default `Taps5`): Tap mode (`Taps3`, `Taps4`, `Taps5`) for Upscaling.
 - `FinalSharpenStrength` (Default `30%`, 0–100%): Unsharp mask strength for final image upscaling.
+- `FinalImageTarget` (Default `GameCamera`): Target camera `GameCamera` or `MainTagged`.
+- `LogCamerasAndCanvases` (Button `Dump now`): Dumps camera and canvas details to the BepInEx log.
 ### 6. Extra Image Upscaling settings that will be removed to make it not bloated
 - `FinalJitterAmplitude` (Advanced, Default `70`, 0–100): Sub-pixel camera jitter amplitude for `Temporal`.
 - `FinalJitterCycle` (Advanced, Default `8`, 2–32): Number of jitter steps in a cycle for `Temporal`.
@@ -112,8 +114,6 @@ Using a combination of these parameters can make the game look the same, but com
 - `FinalLightNewFrameWeight` (Advanced, Default `40`, 0–100): New-frame blend weight percentage while stationary in `TemporalLight`.
 - `FinalLightRejectDeadZone` (Advanced, Default `2`, 0–100): Color-change dead zone percentage in `TemporalLight`.
 - `FinalLightRejectRange` (Advanced, Default `8`, 0–100): Color-change fade-out range percentage in `TemporalLight`.
-- `FinalImageTarget` (Default `GameCamera`): Target camera `GameCamera` or `MainTagged`.
-- `LogCamerasAndCanvases` (Button `Dump now`): Dumps camera and canvas details to the BepInEx log.
 
 The main menu "Blur Quality" setting is removed from the main menu, as it no longer has any effect with this mod enabled which i might change.
 
