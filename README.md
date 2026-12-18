@@ -57,7 +57,7 @@ Using a combination of these parameters can make the game look the same, but com
 
 - `HeroLight` (Default `50%`): Hero light strength. `50%` = as the game, `0%` = off, `100%` = double.
 - `UltraWideOverride` (Default `true`): For the Silksong Ultra-Wide mod. (On = this mod's `HeroLight` wins; Off = Ultra-Wide's setting are used instead).
-- `BloomResolution` (Default `Medium`): Size of the bloom texture: `VeryLow` (12%), `Low` (25%), `Medium` (33%), `High` (50%". Lower/Smaller is faster and blockier.
+- `BloomResolution` (Default `Medium`): Size of the bloom texture: `VeryLow` (12%), `Low` (25%), `Medium` (33%), `High` (50%). Lower/Smaller is faster and blockier.
 - `BloomBlurIterations` (Default `1`, 1–16): Bloom blur iterations. More = wider glow.
 - `BloomStrength` (Default `50%`): Bloom strength `50%` = as the game, `100%` = double, `0%` = off.
 - `BloomThreshold` (Default `50%`): Bloom threshold `50%` = as the game, lower = more glow, `100%` = no bloom.
@@ -86,7 +86,7 @@ Using a combination of these parameters can make the game look the same, but com
 
 - `UpscaleMode` (Default `Off`): `Off`, `Spatial`, or `ExperimentalTemporal` for background blur upscaling.
 - `SharpenStrength` (Default `50%`, 0–100%): Sharpening for blur upscaling. `0` = off.
-- `BloomSharpenStrength` (Default `50%`, 0–100%): Sharpening for `UpscaleBloom` (`0` = off) (might remove since it costs nothing to use)..
+- `BloomSharpenStrength` (Default `50%`, 0–100%): Sharpening for `UpscaleBloom` (`0` = off) (might remove since it costs nothing to use).
 - `UpscalePreset` (Default `Quality`): Downscale factor scales on BlurTextureHeight `UltraQuality` 77%, `Quality` 66%, `Balanced` 59%, `Performance` 50%.
 - `UpscaleTaps` (Default `Taps5`): Filter tap mode `Taps3`, `Taps4`, `Taps5` for upscaling when sharpening is above `0`.
 - `UpscaleDownscale` (Default `Filtered`): Blur source downscaling `Filtered` or `Bilinear` (will remove since filtered costs nothing).
